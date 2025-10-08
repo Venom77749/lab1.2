@@ -14,6 +14,8 @@
 5. Вывод результата преобразования пользователю.
    
 #### Тестирование
+<img width="133" height="36" alt="image" src="https://github.com/user-attachments/assets/c3a8c20b-1860-4a2c-840c-c17f46191653" />
+
 
 ### 1.5
 Дана сигнатура функции: bool is2Digits (int x);
@@ -28,6 +30,8 @@ x и возвращала true, если оно двузначное.
 5. Вывести результат проверки.
 
 #### Тестирование
+<img width="118" height="39" alt="image" src="https://github.com/user-attachments/assets/75ff1fcc-1528-4c1f-a8bc-70960916bb82" />
+
 
 ### 1.7
 Диапазон.
@@ -46,6 +50,8 @@ x и возвращала true, если оно двузначное.
 5. Вывести результат.
 
 #### Тестирование
+<img width="116" height="80" alt="image" src="https://github.com/user-attachments/assets/dbb93d3b-4828-4532-b39b-91a6fbc19044" />
+
 
 ### 1.9
 Дана сигнатура функции: bool isEqual(int a, int b, int c);
@@ -59,6 +65,8 @@ x и возвращала true, если оно двузначное.
 4. Вывести результат проверки.
 
 #### Тестирование
+<img width="115" height="82" alt="image" src="https://github.com/user-attachments/assets/73d64098-aa17-4549-9bb1-ef9d6a2f6dbe" />
+
 
 ### 2.3
 Дана сигнатура функции: bool is35 (int x);
@@ -75,6 +83,8 @@ x и возвращала true, если оно двузначное.
 5. Вывести результат проверки.
 
 #### Тестирование
+<img width="115" height="39" alt="image" src="https://github.com/user-attachments/assets/02624f6b-d2ba-45a3-bad8-fec1dee9a572" />
+
 
 ### 2.5
 Тройной максимум.
@@ -92,6 +102,8 @@ x и возвращала true, если оно двузначное.
 6. Вывести результат функции.
 
 #### Тестирование
+<img width="117" height="81" alt="image" src="https://github.com/user-attachments/assets/d98c741b-fbc9-4fe3-a815-b398fedec072" />
+
 
 ### 2.7
 Двойная сумма.
@@ -109,6 +121,8 @@ x и возвращала true, если оно двузначное.
 6. Вывести результат.
 
 #### Тестирование
+<img width="126" height="59" alt="image" src="https://github.com/user-attachments/assets/01e58b87-9b94-4cf7-9310-d1712af54cb4" />
+
 
 ### 2.9
 День недели.
@@ -135,14 +149,14 @@ x и возвращала true, если оно двузначное.
 4. Вывести результат.
 
 #### Тестирование
+<img width="152" height="43" alt="image" src="https://github.com/user-attachments/assets/9ff17070-858b-40c2-8dd3-551d4ef28af5" />
+
 
 ### 3.3
 Четные числа.
 Дана сигнатура функции: String chet (int x);
 Необходимо реализовать функцию таким образом, чтобы она возвращала
 строку, в которой будут записаны все четные числа от 0 до x (включительно).
-Подсказа для обеспечения качества кода: инструкцию if использовать не
-следует.
 
 #### Алгоритм решения 
 1. Ввести целое число x
@@ -152,6 +166,8 @@ x и возвращала true, если оно двузначное.
 5. Вывести результат.
 
 #### Тестирование
+<img width="185" height="37" alt="image" src="https://github.com/user-attachments/assets/dc3115a3-a9bf-468c-bc01-ec74ff30d8a3" />
+
 
 ### 3.5
 Длина числа.
@@ -171,6 +187,8 @@ Int у=123/10; // у будет иметь значение 12
 7. Вывести результат.
 
 #### Тестирование
+<img width="114" height="40" alt="image" src="https://github.com/user-attachments/assets/5eea27c0-c6d1-4a5d-916c-c47842e9e204" />
+
 
 ### 3.7
  Квадрат.
@@ -187,6 +205,8 @@ Int у=123/10; // у будет иметь значение 12
 5. В результате выводится квадрат из символов '*' размером x*x.
 
 #### Тестирование
+<img width="90" height="111" alt="image" src="https://github.com/user-attachments/assets/c8c14379-823b-4041-8019-29261873e6ad" />
+
 
 ### 3.9
 Правый треугольник.
@@ -206,6 +226,8 @@ Int у=123/10; // у будет иметь значение 12
 6. В результате формируется правосторонний прямоугольный треугольник высотой x.
 
 #### Тестирование
+<img width="93" height="130" alt="image" src="https://github.com/user-attachments/assets/fe7900d7-67e5-4bbd-8339-74f7fe3531fa" />
+
 
 ### 4.3
 Поиск максимального.
@@ -226,6 +248,8 @@ Int у=123/10; // у будет иметь значение 12
 10. свободить память массива.
 
 #### Тестирование
+<img width="357" height="57" alt="image" src="https://github.com/user-attachments/assets/6d7671c2-e50e-4297-9ce7-9eeddfaba3b1" />
+
 
 ### 4.5
 Добавление массива в массив.
@@ -247,6 +271,8 @@ Int у=123/10; // у будет иметь значение 12
 10. Освободить выделенную память.
 
 #### Тестирование
+<img width="419" height="118" alt="image" src="https://github.com/user-attachments/assets/c59f48b7-e264-4676-b39c-9939d7c8952a" />
+
 
 ### 4.7
 Возвратный реверс.
@@ -264,6 +290,8 @@ Int у=123/10; // у будет иметь значение 12
 7. Освободить память для arr и result.
 
 #### Тестирование
+<img width="436" height="61" alt="image" src="https://github.com/user-attachments/assets/a950709f-c3fd-4f04-ba51-aeb1319e47f9" />
+
 
 ### 4.9
 Все вхождения.
@@ -283,3 +311,4 @@ Int у=123/10; // у будет иметь значение 12
 6. Освободить выделенную память.
 
 #### Тестирование
+<img width="448" height="81" alt="image" src="https://github.com/user-attachments/assets/86500e64-3b4a-48f9-b135-1c02e3bc35bd" />
