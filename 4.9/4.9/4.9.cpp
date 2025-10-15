@@ -20,17 +20,35 @@ int* findAll(int arr[], int size, int x, int& result_size) {
     return result;
 }
 
+int safeInput() {
+    int x{};
+    while (true) {
+        std::cin >> x;
+
+        if (std::cin.fail()) {
+            std::cin.clear(); // сбросить флаги ошибок
+            std::cin.ignore(32767, '\n'); // очистить буфер до новой строки
+            std::cout << "Ошибка: введите целое число!\n";
+        }
+        else {
+            std::cin.ignore(32767, '\n'); // очистить хвост строки
+            return x;
+        }
+    }
+}
+
 int main() {
     setlocale(LC_ALL, "rus");
 
     int size{};
     std::cout << "Введите размер массива: ";
-    std::cin >> size;
+    size = safeInput();
 
     int* arr = new int[size];
-    std::cout << "Введите элементы массива через пробел: ";
+    std::cout << "Введите элементы массива" << std::endl;
     for (int i = 0; i < size; ++i) {
-        std::cin >> arr[i];
+        std::cout << "Элемент " << i + 1 << ": ";
+        arr[i] = safeInput();
     }
 
     int x{};

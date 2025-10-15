@@ -12,6 +12,22 @@ int max3(int x, int y, int z)
     return max;
 }
 
+int safeInput() {
+    int x{};
+    while (true) {
+        std::cin >> x;
+
+        if (std::cin.fail()) {
+            std::cin.clear(); // сбросить флаги ошибок
+            std::cin.ignore(32767, '\n'); // очистить буфер до новой строки
+            std::cout << "Ошибка: введите целое число!\n";
+        }
+        else {
+            std::cin.ignore(32767, '\n'); // очистить хвост строки
+            return x;
+        }
+    }
+}
 
 int main()
 {
@@ -19,11 +35,11 @@ int main()
 
     int x{}, y{}, z{};
     std::cout << "x = ";
-    std::cin >> x;
+    x = safeInput();
     std::cout << "y = ";
-    std::cin >> y;
+    y = safeInput();
     std::cout << "z = ";
-    std::cin >> z;
+    z = safeInput();
 
     std::cout << "Результат: " << max3(x, y, z);
 

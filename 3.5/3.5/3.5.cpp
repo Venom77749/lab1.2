@@ -18,7 +18,6 @@ int numLen(long x)
     return value;
 }
 
-
 int main()
 {
     setlocale(LC_ALL, "rus");

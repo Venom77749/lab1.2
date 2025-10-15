@@ -7,7 +7,7 @@ std::string chet(int x)
 
     if (x >= 0)
     {
-        for (int i{}; i < x; i += 2)
+        for (int i{}; i <= x; i += 2)
         {
             nums += std::to_string(i) + " ";
         }
@@ -16,7 +16,7 @@ std::string chet(int x)
     }
     else if (x < 0)
     {
-        for (int i{}; i > x; i -= 2)
+        for (int i{}; i >= x; i -= 2)
         {
             nums += std::to_string(i) + " ";
         }

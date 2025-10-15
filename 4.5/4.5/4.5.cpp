@@ -21,32 +21,52 @@ int* add(int arr[], int size_arr, int ins[], int size_ins, int pos) {
     return result;
 }
 
+int safeInput() {
+    int x{};
+    while (true) {
+        std::cin >> x;
+
+        if (std::cin.fail()) {
+            std::cin.clear(); // сбросить флаги ошибок
+            std::cin.ignore(32767, '\n'); // очистить буфер до новой строки
+            std::cout << "Ошибка: введите целое число!\n";
+        }
+        else {
+            std::cin.ignore(32767, '\n'); // очистить хвост строки
+            return x;
+        }
+    }
+}
+
 int main() {
     setlocale(LC_ALL, "rus");
 
     int size_arr;
     std::cout << "Введите размер исходного массива: ";
-    std::cin >> size_arr;
+    size_arr = safeInput();
     int* arr = new int[size_arr];
 
-    std::cout << "Введите элементы исходного массива: ";
-    for (int i = 0; i < size_arr; ++i) {
-        std::cin >> arr[i];
+    std::cout << "Введите элементы исходного массива" << std::endl;
+    for (int i = 0; i < size_arr; ++i)
+    {
+        std::cout << "Элемент " << i + 1 << ": ";
+        arr[i] = safeInput();
     }
 
-    int size_ins;
+    int size_ins{};
     std::cout << "Введите размер массива для вставки: ";
-    std::cin >> size_ins;
+    size_ins = safeInput();
     int* ins = new int[size_ins];
 
-    std::cout << "Введите элементы массива для вставки: ";
+    std::cout << "Введите элементы массива для вставки" << std::endl;
     for (int i = 0; i < size_ins; ++i) {
-        std::cin >> ins[i];
+        std::cout << "Элемент " << i + 1 << ": ";
+        ins[i] = safeInput();
     }
 
-    int pos;
+    int pos{};
     std::cout << "Введите позицию для вставки (от 0 до " << size_arr << "): ";
-    std::cin >> pos;
+    pos = safeInput();
 
     // Защита от некорректной позиции
     if (pos < 0) pos = 0;
